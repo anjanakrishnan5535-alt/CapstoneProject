@@ -13,9 +13,9 @@ const{loginAtCheckout} = require ('../utils/loginHelper')
         this.excavatorPrice = row.locator('span[data-test="product-price"]').first();
         this.excavatorTotalPrice = row.locator('td').nth(3);
         this.cartTotal = page.locator('td[data-test="cart-total"]');
-    
-        this.proccedButton = page.locator('//button[@data-test="proceed-1"]'); 
-        this.proccedBtn = page.getByRole('button',{name:' Proceed to checkout '});
+        this.proccedButton = page.getByRole('button', { name: 'Proceed to checkout' });
+       // this.proccedButton = page.locator('//button[@data-test="proceed-1"]'); 
+        this.proccedBtn =page.getByRole('button', { name: 'Proceed to checkout' });
         this.continueasGuest = page.getByRole('tab',{name:'Continue as Guest'}); 
         this.billingAddressheading = page.getByRole('heading',{name:'Billing Address'});
          
@@ -56,7 +56,10 @@ const{loginAtCheckout} = require ('../utils/loginHelper')
                             await expect(this.excavatorTotalPrice).toBeVisible();
                         }
                             async clickproccedButton(){
-                                  await this.proccedButton.click();
+                                  
+                                  //await this.page.waitForLoadState('networkidle');
+                                    //await this.proccedButton.waitFor({ state: 'visible' });
+                                    await this.proccedButton.click();
                             }
                                             async verifycontinueasGuest(){
                                                 await expect(this.continueasGuest).toBeVisible();
