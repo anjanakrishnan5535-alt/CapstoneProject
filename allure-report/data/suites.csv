@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9299","User can login using Credentials","chromium","2026-12-18","passed","2026-12-18","","login.spec.js","",""
+"","11962","Verify the price asper the required hours of the rental vehicle","chromium","2026-12-18","passed","2026-12-18","","categoriesPage.spec.js","",""
+"","11901","ToolCabinet quantity and add to cart flow","chromium","2026-12-18","passed","2026-12-18","","home.spec.js","",""
+"","8922","verify the Quantity and add to favourites","chromium","2026-12-18","passed","2026-12-18","","pliersPage.spec.js","",""

@@ -1,0 +1,3 @@
+Success Message:  Product added to shopping cart. 
+verifyquantityInputIsTwo: 2
+verifyproductTitle:  Tool Cabinet  ECO

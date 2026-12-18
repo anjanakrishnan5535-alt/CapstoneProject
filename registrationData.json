@@ -1,0 +1,18 @@
+{
+"validUser":{
+     "firstName" : "Anjana",
+     "lastName" : "Krishnan",
+     "dateOfBirth" : "1998-05-15",
+     "country" : "India",
+     "postalCode" : "682016",
+     "houseNumber" : "12A",
+     "Street" :"MG Road",
+     "City" :"Kochi",
+     "State" :"Kerala",
+     "phoneNumber" : "9874563201",
+     "email" : "anjana1997@gmail.com",
+     "password" : "anju@1997"
+     
+
+}
+}
