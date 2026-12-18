@@ -1,1 +1,0 @@
-Success Message:  Product added to shopping cart. 
